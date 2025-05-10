@@ -1,0 +1,1 @@
+This section is intended for developers who want to contribute to, develop for, or simply learn about Hyper CMS.
